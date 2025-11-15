@@ -10,7 +10,7 @@ Simple crypto data viewer with FastAPI backend and React + Vite frontend. Fetch 
 ## Backend — Step by Step
 1. Open PowerShell and go to backend directory:
    ```powershell
-   cd c:\Users\toadi\OneDrive\Desktop\crypto-mcp-fullstack\backend
+   cd backend
    ```
 2. Activate virtual environment:
    ```powershell
@@ -32,7 +32,7 @@ Simple crypto data viewer with FastAPI backend and React + Vite frontend. Fetch 
 ## Frontend — Step by Step
 1. Open a new PowerShell and go to frontend directory:
    ```powershell
-   cd c:\Users\toadi\OneDrive\Desktop\crypto-mcp-fullstack\frontend
+   cd frontend
    ```
 2. Install dependencies:
    ```powershell
